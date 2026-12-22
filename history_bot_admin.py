@@ -37,7 +37,7 @@ SHEET_REFRESH_MIN = 30
 
 # Укажите Telegram ID администраторов в переменной окружения ADMIN_IDS:
 # ADMIN_IDS=6348150436
-ADMIN_IDS = {int(x) for x in __import__("os").getenv("ADMIN_IDS", "").split(",") if x.strip().isdigit()}
+ADMIN_IDS = {int(x) for x in __import__("os").getenv("ADMIN_IDS", "6348150436").split(",") if x.strip().isdigit()}
 ADMIN_QUESTIONS_FILE = "admin_questions.json"        # как часто обновлять вопросы из таблицы
 
 logging.basicConfig(
